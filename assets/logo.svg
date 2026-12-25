@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+<defs>
+<radialGradient id="lg" cx="50%" cy="50%" r="50%">
+  <stop offset="30%" stop-color="#fff4e8" stop-opacity=".92"/>
+  <stop offset="46%" stop-color="#d2bcff" stop-opacity=".68"/>
+  <stop offset="72%" stop-color="#6b3fe0" stop-opacity=".28"/>
+  <stop offset="100%" stop-color="#3b2f88" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="dk" x1="0%" y1="50%" x2="100%" y2="50%">
+  <stop offset="0%" stop-color="#5d3cc8"/>
+  <stop offset="48%" stop-color="#d2bcff"/>
+  <stop offset="82%" stop-color="#ffe7d0"/>
+  <stop offset="100%" stop-color="#ffffff"/>
+</linearGradient>
+<clipPath id="front"><rect x="0" y="64" width="128" height="64"/></clipPath>
+</defs>
+<circle cx="64" cy="64" r="52" fill="url(#lg)"/>
+<ellipse cx="64" cy="64" rx="52" ry="18" transform="rotate(-9 64 64)" fill="url(#dk)" opacity=".55"/>
+<circle cx="64" cy="64" r="22" fill="#03010a"/>
+<g clip-path="url(#front)">
+  <ellipse cx="64" cy="64" rx="52" ry="15" transform="rotate(-9 64 64)" fill="none" stroke="url(#dk)" stroke-width="10"/>
+</g>
+</svg>

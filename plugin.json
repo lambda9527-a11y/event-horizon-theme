@@ -1,0 +1,28 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "event-horizon-theme",
+  "displayName": "Event Horizon Theme",
+  "version": "4.1.0",
+  "description": "Deep-black Midnight Galaxy theme for Google Antigravity with a 1080p 24fps 3D volumetric relativistic black-hole animated WebP wallpaper, light-violet code highlighting, and a translucent chatColumn reading veil.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "lambda9527-a11y",
+    "url": "https://github.com/lambda9527-a11y"
+  },
+  "homepage": "https://github.com/lambda9527-a11y/event-horizon-theme",
+  "repository": "https://github.com/lambda9527-a11y/event-horizon-theme",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "dark",
+    "black-hole",
+    "space",
+    "animated-wallpaper",
+    "midnight-galaxy"
+  ],
+  "suggestedPrompts": [
+    "Tune the Event Horizon wallpaper opacity or chatColumn reading veil",
+    "Adjust the light-violet syntax highlighting contrast in Event Horizon",
+    "Add a paired Light mode variant to Event Horizon Theme"
+  ]
+}
